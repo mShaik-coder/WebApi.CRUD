@@ -14,3 +14,5 @@ out put
 create mode 100644 Login.html
 
 now all the files in local maching ready with all the changes but we need to push those changes to main directory
+
+to push the changes to main branch use the command ==> git push
