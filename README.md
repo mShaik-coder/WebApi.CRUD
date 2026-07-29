@@ -8,3 +8,7 @@ After adding new file in project or existing file modified we need to use
 command ==> git add Filename
 for adding multiple files to git use ==> git add .
 for checking status use command ==> git status
+for commiting the added file modified text use command ==> git commit -m "add login page"
+out put
+2 files changed, 8 insertions(+)
+create mode 100644 Login.html
