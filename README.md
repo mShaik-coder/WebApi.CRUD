@@ -12,3 +12,5 @@ for commiting the added file modified text use command ==> git commit -m "add lo
 out put
 2 files changed, 8 insertions(+)
 create mode 100644 Login.html
+
+now all the files in local maching ready with all the changes but we need to push those changes to main directory
