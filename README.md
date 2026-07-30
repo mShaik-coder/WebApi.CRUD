@@ -16,3 +16,13 @@ create mode 100644 Login.html
 now all the files in local maching ready with all the changes but we need to push those changes to main directory
 
 to push the changes to main branch use the command ==> git push
+
+creating brach use command ==> git branch -m branch_name
+
+to check in which branch we are use command ==> git branch
+
+to checkout means move from one branch to another use command ==> git checkout branch_name
+
+for deleting branch use command ==> git branch -d branch_name
+
+for creating Branch name use command ==> git checkout -b branch_name
